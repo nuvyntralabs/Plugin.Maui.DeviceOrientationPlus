@@ -9,7 +9,7 @@ Screen orientation lock, unlock, change events, and per-page set for .NET MAUI o
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.DeviceOrientationPlus
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-device-orientation-plus/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+)
 
 ## When to consider this repository
 
@@ -30,7 +30,7 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 
 ## Important
 
-- `net10.0` without an OS TFM uses an in-memory orientation so tests and shared code can run.
+- `net11.0` without an OS TFM uses an in-memory orientation so tests and shared code can run.
 - Native lock APIs are Android (`Activity.RequestedOrientation`) and iOS (`UIWindowScene` geometry / supported interface orientations).
 - Do not present this plugin as a Windows / Mac Catalyst solution unless this README says otherwise.
 - Pair `SetAsync` / `Lock` with `Unlock` on `OnDisappearing`, or use `Orientation.Preferred` / `Bind`.
